@@ -1,0 +1,1 @@
+# qursga-yozilish-
